@@ -2,6 +2,8 @@
 
 TicTacToe game creation and algorithm comparison using vibe coding vs my head.
 
+Used GitHub Copilot (GPT-4.1) extension in agent mode for vscode to create the game framework and implement algorithms.
+
 ## Round 1
 
 **BestAI** - asked to produce the best possible algorithm for tictactoe. Seems to use minimax, however I'm still able to beat it by hand.
@@ -56,7 +58,7 @@ Draws: 0
 
 **KristisAI_3** - now should be a bugless working minmax implementation - meaning it should never lose.
 
-Firsly I checked if the algorithm seems to play the perfect game and it does.
+Firstly, I checked if the algorithm seems to play the perfect game and it does.
 ```
 Results after 3 games:
 Player 1 (X): Human
